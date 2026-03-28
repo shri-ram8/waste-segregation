@@ -1,6 +1,6 @@
 // ─── Firebase Config ─────────────────────────────────────────────────
 const firebaseConfig = {
-  apiKey:      "376213971904",       // ← Replace with yours
+  apiKey:      "AIzaSyDxiTuekXYlxkPhgL0GLzbEDXtHatth7es",       // ← Replace with yours
   authDomain:  "waste-segregation-bcb66.firebaseapp.com",
   databaseURL: "https://waste-segregation-bcb66-default-rtdb.firebaseio.com",
   projectId:   "waste-segregation-bcb66",
